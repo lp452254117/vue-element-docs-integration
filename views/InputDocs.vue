@@ -1,14 +1,14 @@
 <template>
   <div class="page-container">
-    <h2 class="text-3xl font-medium text-gray-800 mb-6">Input 输入框</h2>
-    <p class="text-sm text-gray-500 mb-10">通过鼠标或键盘输入字符。</p>
+    <h2 class="page-title">Input 输入框</h2>
+    <p class="page-description">通过鼠标或键盘输入字符。</p>
 
     <!-- 示例 1 -->
     <demo-block title="基础用法" :code="codeBasic">
       <template slot="source">
         <el-input v-model="input" placeholder="请输入内容" style="width: 240px;"></el-input>
       </template>
-      <div v-if="input" class="mt-2 text-xs text-gray-500">当前值: {{ input }}</div>
+      <div v-if="input" class="input-value">当前值: {{ input }}</div>
     </demo-block>
 
     <!-- 示例 2 -->
@@ -24,12 +24,44 @@
     </demo-block>
 
     <!-- 属性表格 -->
-    <div class="mt-12">
-      <h3 class="text-2xl font-medium text-gray-800 mb-6">Attributes</h3>
+    <div class="attributes-section">
+      <h3 class="section-title">Attributes</h3>
       <attributes-table :data="attributes"></attributes-table>
     </div>
   </div>
 </template>
+
+<style scoped>
+.page-title {
+  font-size: 1.875rem;
+  font-weight: 500;
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+}
+
+.page-description {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 2.5rem;
+}
+
+.input-value {
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.attributes-section {
+  margin-top: 3rem;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+}
+</style>
 
 <script>
 import DemoBlock from '../components/DemoBlock.vue'

@@ -1,7 +1,7 @@
 <template>
   <div class="page-container">
-    <h2 class="text-3xl font-medium text-gray-800 mb-6">Button 按钮</h2>
-    <p class="text-sm text-gray-500 mb-10">常用的操作按钮。</p>
+    <h2 class="page-title">Button 按钮</h2>
+    <p class="page-description">常用的操作按钮。</p>
 
     <!-- 示例 1 -->
     <demo-block title="基础用法" :code="codeBasic">
@@ -32,12 +32,38 @@
     </demo-block>
 
     <!-- 属性表格 -->
-    <div class="mt-12">
-      <h3 class="text-2xl font-medium text-gray-800 mb-6">Attributes</h3>
+    <div class="attributes-section">
+      <h3 class="section-title">Attributes</h3>
       <attributes-table :data="attributes"></attributes-table>
     </div>
   </div>
 </template>
+
+<style scoped>
+.page-title {
+  font-size: 1.875rem;
+  font-weight: 500;
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+}
+
+.page-description {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 2.5rem;
+}
+
+.attributes-section {
+  margin-top: 3rem;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+}
+</style>
 
 <script>
 import DemoBlock from '../components/DemoBlock.vue'
