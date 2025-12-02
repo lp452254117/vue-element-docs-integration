@@ -1,0 +1,5 @@
+{
+  "name": "Vue Element Docs Integration",
+  "description": "A Vue 2.6 + Element UI documentation site integration template. Features nested routing, sidebar navigation, and live demo blocks with source code viewing.",
+  "requestFramePermissions": []
+}
